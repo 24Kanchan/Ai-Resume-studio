@@ -1,0 +1,6 @@
+{
+  "name": "AI Resume Studio",
+  "description": "Build Your Future. One Resume at a Time. Smart AI-powered resume builder with live A4 preview, 5 executive templates, ATS scoring, job matching, and cover letter generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
